@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "SQR Graph Fingerprinting"
+abstract: "Graph structural fingerprinting via transverse-field Ising model evolution."
+authors:
+  - name: "Chaos Driven Technologies"
+    website: "https://chaosdriven.tech"
+repository-code: "https://github.com/ChaosDrivenTech/sqr-graph-fingerprinting"
+url: "https://chaosdriven.tech"
+license: MIT
+date-released: "2026-04-09"
